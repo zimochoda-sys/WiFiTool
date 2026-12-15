@@ -1,4 +1,4 @@
-﻿name: Sprawdzanie kodu PowerShell
+name: Sprawdzanie kodu PowerShell
 on: [push]
 jobs:
   analiza:
